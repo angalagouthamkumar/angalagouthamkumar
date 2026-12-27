@@ -10,7 +10,7 @@
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/goouthamkumar)
   [![Email](https://img.shields.io/badge/Email-23354B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@goouthamkumar.in)
 
-  [About](#about) · [Projects](#selected-projects) · [Engineering stack](#engineering-stack) · [Experience](#experience) · [Activity](#github-activity)
+  [About](#about) · [Projects](#selected-projects) · [Engineering stack](#engineering-stack) · [Experience](#experience)
 
 </div>
 
@@ -119,18 +119,6 @@ Malla Reddy College of Engineering (affiliated to JNTUH) · Expected 2027
 | Full Stack Web Development certification (2026) | ApnaCollege |
 | AI/ML fundamentals, project management and professional development (2025–2026) | IBM SkillsBuild |
 | Smart India Hackathon — Farmer Buyer project, SIH26132 (2026) | MERN marketplace for crop listings, offers and orders |
-
-## GitHub activity
-
-<div align="center">
-
-  <a href="https://github.com/angalagouthamkumar">
-    <img src="https://streak-stats.demolab.com?user=angalagouthamkumar&amp;theme=dark&amp;hide_border=true&amp;background=0c1726&amp;ring=79e1cc&amp;fire=8bbaff&amp;currStreakLabel=79e1cc" width="85%" alt="GitHub contribution streak" />
-  </a>
-
-  [Contribution history](https://github.com/angalagouthamkumar#contribution-activity) · [Public repositories](https://github.com/angalagouthamkumar?tab=repositories)
-
-</div>
 
 ## Let's connect
 
