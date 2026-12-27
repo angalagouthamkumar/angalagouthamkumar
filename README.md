@@ -80,13 +80,10 @@ My interests span full-stack web development, Java backend engineering, REST API
 <div align="center">
 
 <a href="https://github.com/angalagouthamkumar">
-  <img src="https://github-readme-stats.vercel.app/api?username=angalagouthamkumar&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0c1726&amp;title_color=58edd3&amp;text_color=d0ddec&amp;icon_color=68b6ff" width="49%" alt="GitHub activity statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=angalagouthamkumar&amp;layout=compact&amp;hide_border=true&amp;bg_color=0c1726&amp;title_color=58edd3&amp;text_color=d0ddec" width="49%" alt="Languages used in public repositories" />
-</a>
-
-<a href="https://github.com/angalagouthamkumar">
   <img src="https://streak-stats.demolab.com?user=angalagouthamkumar&amp;theme=dark&amp;hide_border=true&amp;background=0c1726&amp;ring=58edd3&amp;fire=68b6ff&amp;currStreakLabel=58edd3" width="75%" alt="GitHub contribution streak" />
 </a>
+
+[View my contributions and activity](https://github.com/angalagouthamkumar#year-link-2026) · [Explore my repositories](https://github.com/angalagouthamkumar?tab=repositories)
 
 </div>
 
