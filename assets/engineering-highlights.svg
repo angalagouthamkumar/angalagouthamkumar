@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="308" viewBox="0 0 1200 308" role="img" aria-label="Engineering highlights: full-stack engineering, AI integration, real-time systems, cloud and delivery">
+<defs><linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#151f2e"/><stop offset="1" stop-color="#172b3b"/></linearGradient></defs><g transform="translate(2 2)" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif"><rect x="1" y="1" width="588" height="144" rx="15" fill="url(#panel)" stroke="#364a60" stroke-width="2"/>
+ <rect x="21" y="22" width="72" height="72" rx="14" fill="#79e1cc" opacity=".09"/>
+ <g transform="translate(27 29)"><path d="M18 17L5 29l13 12M42 17l13 12-13 12M32 10l-8 38" fill="none" stroke="#79e1cc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+ <text x="112" y="48" fill="#f2f6fb" font-size="27" font-weight="700">Full-stack engineering</text>
+ <text x="112" y="80" fill="#79e1cc" font-size="21" font-weight="600">React · Next.js · Node.js</text>
+ <text x="112" y="111" fill="#bdccdc" font-size="18">Modular REST APIs &amp; state management</text>
+</g><g transform="translate(608 2)" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif"><rect x="1" y="1" width="588" height="144" rx="15" fill="url(#panel)" stroke="#364a60" stroke-width="2"/>
+ <rect x="21" y="22" width="72" height="72" rx="14" fill="#b6a5ff" opacity=".09"/>
+ <g transform="translate(27 29)"><path d="M28 5l7 17 18 7-18 7-7 18-7-18-18-7 18-7z" fill="none" stroke="#b6a5ff" stroke-width="3" stroke-linejoin="round"/></g>
+ <text x="112" y="48" fill="#f2f6fb" font-size="27" font-weight="700">AI integration</text>
+ <text x="112" y="80" fill="#b6a5ff" font-size="21" font-weight="600">AI chat · RAG · OpenAI APIs</text>
+ <text x="112" y="111" fill="#bdccdc" font-size="18">Source-grounded retrieval &amp; chat flows</text>
+</g><g transform="translate(2 156)" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif"><rect x="1" y="1" width="588" height="144" rx="15" fill="url(#panel)" stroke="#364a60" stroke-width="2"/>
+ <rect x="21" y="22" width="72" height="72" rx="14" fill="#8de1f8" opacity=".09"/>
+ <g transform="translate(27 29)"><g stroke="#8de1f8" stroke-width="2.5" fill="#18253a"><path d="M30 12L11 43h38L30 12" fill="none"/><circle cx="30" cy="12" r="7"/><circle cx="11" cy="43" r="7"/><circle cx="49" cy="43" r="7"/></g></g>
+ <text x="112" y="48" fill="#f2f6fb" font-size="27" font-weight="700">Real-time systems</text>
+ <text x="112" y="80" fill="#8de1f8" font-size="21" font-weight="600">WebRTC · Socket.IO · WebSockets</text>
+ <text x="112" y="111" fill="#bdccdc" font-size="18">Peer-to-peer media &amp; live collaboration</text>
+</g><g transform="translate(608 156)" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif"><rect x="1" y="1" width="588" height="144" rx="15" fill="url(#panel)" stroke="#364a60" stroke-width="2"/>
+ <rect x="21" y="22" width="72" height="72" rx="14" fill="#f3cd80" opacity=".09"/>
+ <g transform="translate(27 29)"><path d="M12 44C0 42 2 25 15 24c0-19 27-24 34-6 13 0 19 26 1 27z" fill="none" stroke="#f3cd80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+ <text x="112" y="48" fill="#f2f6fb" font-size="27" font-weight="700">Cloud &amp; delivery</text>
+ <text x="112" y="80" fill="#f3cd80" font-size="21" font-weight="600">AWS S3 · Docker · CI/CD</text>
+ <text x="112" y="111" fill="#bdccdc" font-size="18">Cloud storage &amp; application deployment</text>
+</g></svg>

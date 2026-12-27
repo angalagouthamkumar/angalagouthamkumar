@@ -10,7 +10,11 @@
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/goouthamkumar)
   [![Email](https://img.shields.io/badge/Email-23354B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@goouthamkumar.in)
 
-  [About](#about) · [Projects](#selected-projects) · [Engineering stack](#engineering-stack) · [Experience](#experience)
+  [![Download resume](https://img.shields.io/badge/Download%20Resume-246E7C?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/angalagouthamkumar/angalagouthamkumar/raw/refs/heads/main/assets/Goutham_Kumar_Resume.pdf)
+
+  ![Profile views — third-party hit counter](https://komarev.com/ghpvc/?username=angalagouthamkumar&label=PROFILE+VIEWS&color=246e7c&style=flat-square)
+
+  [About](#about) · [Projects](#selected-projects) · [Engineering stack](#engineering-stack) · [Experience](#experience) · [Certifications](#certifications)
 
 </div>
 
@@ -97,6 +101,10 @@ My hands-on work spans professional networking, real-time communication, AI chat
 | **Developer tools** | Git, GitHub, Postman, Axios, Joi, Multer, Firebase, FCM |
 | **Data visualization & maps** | Chart.js, Google Maps API, MapTiler |
 
+## Engineering highlights
+
+<img width="100%" src="./assets/engineering-highlights.svg" alt="Engineering strengths: full-stack web engineering (React, Next.js and Node.js); AI integration (AI chat and RAG); real-time systems (WebRTC, Socket.IO and WebSockets); cloud and delivery (AWS S3, Docker and CI/CD)." />
+
 ## Experience
 
 **Zidio Development** — Software development internship  
@@ -108,22 +116,38 @@ My hands-on work spans professional networking, real-time communication, AI chat
 - Implemented authentication, REST APIs and real-time communication using Node.js, Express.js, MongoDB, JWT, Socket.IO and WebRTC.
 - Contributed through Git-based development and modular backend architecture.
 
-## Education & credentials
+## Education
 
 **B.Tech, Computer Science and Engineering**  
 Malla Reddy College of Engineering (affiliated to JNTUH) · Expected 2027
 
-| Credential / participation | Organization |
-| :--- | :--- |
-| Data Structures & Algorithms certification (2025) | ApnaCollege |
-| Full Stack Web Development certification (2026) | ApnaCollege |
-| AI/ML fundamentals, project management and professional development (2025–2026) | IBM SkillsBuild |
-| Smart India Hackathon — Farmer Buyer project, SIH26132 (2026) | MERN marketplace for crop listings, offers and orders |
+**Smart India Hackathon — Farmer Buyer (SIH26132, 2026)** — MERN marketplace for crop listings, offers and orders.
+
+## Certifications
+
+<table width="100%">
+  <tr>
+    <td valign="top" width="50%"><a href="https://drive.google.com/file/d/1Z6QJahie8vrqMgmLSngwFtiX6KAwDioq/view?usp=sharing"><img width="100%" src="./assets/credentials/dsa.svg" alt="Data Structures &amp; Algorithms — Apna College" /></a><p><a href="https://drive.google.com/file/d/1Z6QJahie8vrqMgmLSngwFtiX6KAwDioq/view?usp=sharing">View certificate</a></p></td>
+    <td valign="top" width="50%"><a href="https://drive.google.com/file/d/1VfFJIdCLyX_rzmdt9Mslai7BZ3PJvNov/view?usp=sharing"><img width="100%" src="./assets/credentials/web.svg" alt="Full Stack Web Development — Apna College" /></a><p><a href="https://drive.google.com/file/d/1VfFJIdCLyX_rzmdt9Mslai7BZ3PJvNov/view?usp=sharing">View certificate</a></p></td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%"><a href="https://www.credly.com/badges/3f0cbff8-f5fb-4e48-bafa-cb4f47302065"><img width="100%" src="./assets/credentials/ibm-ai.svg" alt="Artificial Intelligence Fundamentals — IBM SkillsBuild" /></a><p><a href="https://www.credly.com/badges/3f0cbff8-f5fb-4e48-bafa-cb4f47302065">Verify on Credly</a></p></td>
+    <td valign="top" width="50%"><a href="https://www.credly.com/badges/3f2c62b1-3592-447f-9f71-01a14282e43c"><img width="100%" src="./assets/credentials/ibm-intro.svg" alt="Getting Started with Artificial Intelligence — IBM SkillsBuild" /></a><p><a href="https://www.credly.com/badges/3f2c62b1-3592-447f-9f71-01a14282e43c">Verify on Credly</a></p></td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%"><a href="https://www.credly.com/badges/136652f1-4905-4c1a-9026-6cb75b603208"><img width="100%" src="./assets/credentials/ibm-pm.svg" alt="Project Management Fundamentals — IBM SkillsBuild" /></a><p><a href="https://www.credly.com/badges/136652f1-4905-4c1a-9026-6cb75b603208">Verify on Credly</a></p></td>
+    <td valign="top" width="50%"><a href="https://www.credly.com/badges/e89a8657-a0d0-4f07-9528-7e1df16d87a5"><img width="100%" src="./assets/credentials/ibm-job.svg" alt="Job Application Essentials — IBM SkillsBuild" /></a><p><a href="https://www.credly.com/badges/e89a8657-a0d0-4f07-9528-7e1df16d87a5">Verify on Credly</a></p></td>
+  </tr>
+</table>
+
+[View IBM SkillsBuild credential documents](https://drive.google.com/file/d/11s8P1HlqlK6sGB3cWjL2zQYqUjLYi/view?usp=sharing)
 
 ## Let's connect
 
 I'm interested in contributing to teams that value thoughtful product development, reliable software and continuous learning.
 
 **[Portfolio](https://goouthamkumar.in/)** · **[LinkedIn](https://www.linkedin.com/in/goouthamkumar)** · **[Email](mailto:hello@goouthamkumar.in)**
+
+[View resume](https://github.com/angalagouthamkumar/angalagouthamkumar/blob/main/assets/Goutham_Kumar_Resume.pdf) · [Download resume (PDF)](https://github.com/angalagouthamkumar/angalagouthamkumar/raw/refs/heads/main/assets/Goutham_Kumar_Resume.pdf)
 
 <!-- Design inspiration: https://github.com/abhisheknaiidu/awesome-github-profile-readme — original visual assets and resume-based content. -->
